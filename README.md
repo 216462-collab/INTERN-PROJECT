@@ -13,4 +13,9 @@ If you have any questions or suggestions for improving my code, feel free to ema
 
 I will try my best to upload the code.
 
+**STEP 1: UTC and Local Time**
+
+First, the data I received is quite large and contains many variables to analyze. To obtain the data, I need to download it from a website (censored for privacy reasons).
+The files are saved in this format: `YYYYMMDD-HHMM_censor.csv`, and the timestamps are in UTC.
+My supervisor advised me to add Date and Time columns into the Excel file. Therefore, I created separate Date and Time columns for both UTC and MYT (Malaysia Time), which is UTC +8 hours.
 
